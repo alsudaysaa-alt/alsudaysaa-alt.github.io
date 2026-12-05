@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="34" viewBox="0 0 40 34">
+  <g fill="var(--pattern-ink, #594477)">
+    <path d="M10,3 L17,15 L3,15 Z"/>
+    <path d="M30,20 L37,32 L23,32 Z"/>
+    <path d="M30,3 L37,15 L23,15 Z" opacity=".55"/>
+    <path d="M10,20 L17,32 L3,32 Z" opacity=".55"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+User-agent: *
+Allow: /
+Disallow: /login/
+Disallow: /me/
+Disallow: /manage/
+Disallow: /tasks/
+Disallow: /hours/
+Disallow: /reports/
+Disallow: /review/
+Disallow: /honor/
+Disallow: /certificates/
+Disallow: /files/
+Disallow: /projects/
+Disallow: /shifts/
+Disallow: /partners/
+Disallow: /passport/
+Disallow: /members/
