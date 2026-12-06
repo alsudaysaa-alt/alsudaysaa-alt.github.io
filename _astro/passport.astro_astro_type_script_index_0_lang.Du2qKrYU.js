@@ -1,0 +1,6 @@
+import{r as e}from"./api.CiBy7819.js";import{n as t}from"./member.fREr63HF.js";import{a as n,l as r,u as i}from"./work.B-7vBUAs.js";var a=document.getElementById(`page`);(async()=>{let{perms:o}=await r(),{data:s}=await t.rpc(`my_passport`),c=s??[],l=c.filter(e=>e.stamped),u=Math.max(4,Math.ceil((l.length+1)/4)*4),d=Math.floor(l.length/4);a.innerHTML=`<h1>جواز الفعاليات</h1>${i(o,`/passport/`)}
+    <p class="muted">كل فعالية تحضرها وتنمسح تذكرتك عند الباب تاخذ ختمها. كل ٤ أختام تفتح لك مكافأة. سجّل في الفعاليات وأنت داخل بحسابك عشان يوصلك الختم.</p>
+    ${d?`<p class="notice ok">🎁 فتحت ${d.toLocaleString(`ar-SA`)} مكافأة! كلّم لجنة الموارد لاستلامها.</p>`:``}
+    <div class="passport">${Array.from({length:u},(t,n)=>{let r=l[n];return r?`<div class="stamp door-${e(r.door_type)}" title="${e(r.title)}"><b class="stamp-title">${e(r.title)}</b></div>`:`<div class="stamp empty"></div>`}).join(``)}</div>
+    <h2 style="margin-top:1.5rem">فعالياتي</h2>
+    <ul class="versions">${c.map(t=>`<li>${e(t.title)} · ${n(t.starts_at)} ${t.stamped?`<span class="status s-ok">مختوم</span>`:`<span class="status s-wait">مسجّل</span>`}</li>`).join(``)||`<li class="muted">ما سجّلت في فعاليات بحسابك للحين.</li>`}</ul>`})().catch(()=>{});

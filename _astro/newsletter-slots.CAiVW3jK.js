@@ -1,0 +1,4 @@
+import{r as e,t}from"./newsletter-view.Dard-NpK.js";import{r as n}from"./api.CiBy7819.js";var r=document.querySelector(`[data-newsletter-home]`),i=document.querySelector(`[data-newsletter-announcement]`);(r||i)&&t(1).then(([t])=>{t&&(r&&(r.querySelector(`[data-newsletter-slot]`).innerHTML=e(t,{compact:!0,link:`/newsletter/`}),r.hidden=!1),i&&(i.innerHTML=`<a class="card nl-announce" href="/newsletter/"><div class="card-body">
+        <span class="pill">مثبّت</span> <span class="pill">📰 النشرة الأسبوعية</span>
+        <h2 style="font-size:1.35rem;margin:.3rem 0 0">العدد ${t.issue_no.toLocaleString(`ar-SA`)}: ${n(t.title)}</h2>
+        <p class="muted" style="margin:0">اضغط واقرأ النشرة ←</p></div></a>`,i.hidden=!1))});
