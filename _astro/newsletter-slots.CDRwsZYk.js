@@ -1,0 +1,4 @@
+import{l as e}from"./mag-pages.sQJeJKso.js";import{t}from"./mag-teaser.BCutFr-y.js";import{r as n}from"./api.CiBy7819.js";var r=document.querySelector(`[data-newsletter-home]`),i=document.querySelector(`[data-newsletter-announcement]`);(r||i)&&e(1).then(([e])=>{e&&(r&&(r.hidden=!1,t(r.querySelector(`[data-newsletter-slot]`),e)),i&&(i.innerHTML=`<a class="card nl-announce" href="/newsletter/"><div class="card-body">
+        <span class="pill">مثبّت</span> <span class="pill">📰 النشرة الأسبوعية</span>
+        <h2 style="font-size:1.35rem;margin:.3rem 0 0">العدد ${e.issue_no.toLocaleString(`ar-SA`)}: ${n(e.title)}</h2>
+        <p class="muted" style="margin:0">اضغط واقرأ النشرة ←</p></div></a>`,i.hidden=!1))});
