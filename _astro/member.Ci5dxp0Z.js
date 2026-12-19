@@ -1,0 +1,1 @@
+import{t as e}from"./dist.Bz9hJJvo.js";var t=e(`https://uxpttezlvafhjfogtkhr.supabase.co`,`sb_publishable_GDl_p9fHYsLiKGrmiOZaLA_WoNxl0JC`,{auth:{storage:window.sessionStorage,persistSession:!0,autoRefreshToken:!0,storageKey:`tec-member`}});export{t};
