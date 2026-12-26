@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./env.KaBsgbkn.js";import{t as n}from"./dist.Bz9hJJvo.js";var r=n(t,e,{auth:{storage:window.sessionStorage,persistSession:!0,autoRefreshToken:!0,storageKey:`tec-member`}});export{r as t};

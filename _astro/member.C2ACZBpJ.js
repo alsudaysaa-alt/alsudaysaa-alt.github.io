@@ -1,0 +1,1 @@
+export{t as supabase}from"./member.Bbcfgb5A.js";
