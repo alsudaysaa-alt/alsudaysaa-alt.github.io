@@ -1,0 +1,3 @@
+import{a as e}from"./src.CqgUIzy1.js";import{r as t}from"./api.BdZNtACW.js";var n=(e,n,r=n)=>e?`<p class="head-count"><b>${e.toLocaleString(`ar-SA-u-nu-latn`)}</b> ${t(e>1&&e<11?n:r)}</p>`:``,r=(e,n={})=>`<header class="in-head"><div class="in-head-text">
+    <h1>${t(e)}</h1>${n.lead?`<p class="page-lead">${n.lead}</p>`:``}${n.count??``}${n.under??``}</div>
+    ${n.gauge??``}</header>`,i=e=>e?`<p class="notice ok flash" role="status">${t(e)}</p>`:``;function a(t){let n=Math.min(16,t/3600*16),r=e=>(4-e+16)%16;return`<svg class="hours-door" viewBox="0 0 200 200" aria-hidden="true">${e.map((e,t)=>{let i=r(t);return`<path class="${t%2?`hd-short`:`hd-long`}${n>=i+1?` on`:n>i?` now`:``}" d="${e}"/>`}).join(``)}</svg>`}export{r as i,n,a as r,i as t};

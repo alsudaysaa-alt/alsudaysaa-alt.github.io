@@ -1,0 +1,38 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.supabase.co; media-src 'self' https://*.supabase.co; font-src 'self'; connect-src 'self' https://*.supabase.co; frame-ancestors 'self' http://localhost:5173 https://*.pages.dev; base-uri 'self'; form-action 'self'; object-src 'none'
+/login/*
+  X-Robots-Tag: noindex
+/me/*
+  X-Robots-Tag: noindex
+/_media/*
+  Cache-Control: public, max-age=31536000, immutable
+/_brand/*
+  Cache-Control: public, max-age=86400
+/manage/*
+  X-Robots-Tag: noindex
+/tasks/*
+  X-Robots-Tag: noindex
+/hours/*
+  X-Robots-Tag: noindex
+/reports/*
+  X-Robots-Tag: noindex
+/review/*
+  X-Robots-Tag: noindex
+/honor/*
+  X-Robots-Tag: noindex
+/certificates/*
+  X-Robots-Tag: noindex
+/files/*
+  X-Robots-Tag: noindex
+/projects/*
+  X-Robots-Tag: noindex
+/shifts/*
+  X-Robots-Tag: noindex
+/partners/*
+  X-Robots-Tag: noindex
+/passport/*
+  X-Robots-Tag: noindex

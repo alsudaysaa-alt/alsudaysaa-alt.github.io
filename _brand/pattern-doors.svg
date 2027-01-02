@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <g fill="#8E74C0" fill-rule="evenodd">
+    <path d="M8 26V15a8 8 0 0 1 16 0v11h-5v-9a3 3 0 0 0-6 0v9Z"/>
+    <path d="M40 58V47a8 8 0 0 1 16 0v11h-5v-9a3 3 0 0 0-6 0v9Z"/>
+    <path opacity=".5" d="M40 26V15a8 8 0 0 1 16 0v11Z"/>
+    <path opacity=".5" d="M8 58V47a8 8 0 0 1 16 0v11Z"/>
+  </g>
+</svg>

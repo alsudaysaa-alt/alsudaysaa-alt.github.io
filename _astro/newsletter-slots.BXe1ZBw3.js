@@ -1,0 +1,3 @@
+import{d as e}from"./mag-pages.-meiCdXA.js";import{t}from"./mag-teaser.BPz1OBfO.js";import{r as n}from"./api.BdZNtACW.js";var r=document.querySelector(`[data-newsletter-home]`),i=document.querySelector(`[data-newsletter-announcement]`);(r||i)&&e(1).then(([e])=>{e&&(r&&(r.hidden=!1,t(r.querySelector(`[data-newsletter-slot]`),e)),i&&(i.innerHTML=`<article class="post"><p class="post-when"><b>مثبّت</b>النشرة الأسبوعية</p>
+        <div><h2><a class="stretched" href="/newsletter/">العدد ${e.issue_no.toLocaleString(`ar-SA-u-nu-latn`)}: ${n(e.title)}</a></h2>
+        <p class="muted">افتح المجلة واقرأها.</p></div></article>`,i.hidden=!1))});
